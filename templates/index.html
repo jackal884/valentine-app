@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine 💖</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="card" id="card">
+    <img src="https://picsum.photos/300/200" alt="img">
+    <h2>Will you be my Valentine? ❤️</h2>
+
+    <button class="btn yes" onclick="yesClick()">Yes 💖</button>
+    <button class="btn no" id="noBtn">No 😢</button>
+</div>
+
+<div class="controls">
+    <input type="color" onchange="setCustomColor(this.value)">
+    <button class="color-btn" style="background:#ffd6e0" onclick="setBG('#ffd6e0','#ffeef2')"></button>
+    <button class="color-btn" style="background:#cdb4db" onclick="setBG('#cdb4db','#ffc8dd')"></button>
+    <button class="color-btn" style="background:#a2d2ff" onclick="setBG('#a2d2ff','#bde0fe')"></button>
+    <button class="color-btn" style="background:#d8f3dc" onclick="setBG('#d8f3dc','#b7e4c7')"></button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
